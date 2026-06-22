@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    background-color: #dbe9f4;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #34495e;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #2c3e50;
+}
+
+p {
+    line-height: 1.6;
+}
+
+ul, ol {
+    background: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.content {
+    flex: 1;
+}
+
+aside {
+    width: 220px;
+    height: fit-content;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 25px 0;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+    </style>
+</head>
+<h1>Welcome to My Website</h1>
+
+<div class="container">
+
+    <div class="content">
+
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is Aleena. This is a simple website created using HTML only and a bit of CSS. I love football and my favorite player is Lionel Messi. I am passionate about web development and programming. This website serves as a portfolio to showcase my skills, projects, and contact information.
+        </p>
+
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>Python</li>
+            <li>Java(lol)</li>
+            <li>OOP(fahhhhhhhhh)</li>
+        </ul>
+
+        <h2>My Projects</h2>
+        <ol>
+            <li>Smart Attendance System</li>
+            <li>Tic Tac Toe Game</li>
+            <li>QR Code Attendance Project</li>
+        </ol>
+
+        <h2>Contact Information</h2>
+        <p>Email: example@email.com</p>
+        <p>Phone: +92 300 1234567</p>
+
+        <h2>Feedback Form</h2>
+        <form>
+            Name:<br>
+            <input type="text"><br><br>
+
+            <label>Email Address:</label><br>
+            <input type="email" placeholder="example@gmail.com" required>
+            <br><br>
+            <p>Are you a Messi fan?</p>
+<input type="radio" name="answer" value="yes"> <label for="yes">Yes</label>
+<input type="radio" name="answer" value="no"> <label for="no">No</label>
+<br><br>
+<p> Messi won the World Cup?
+    <input type="radio" name="goal" value="2014">   2014 World <Cup></Cup>
+    <input type="radio" name="goal" value="2018">   2018 World <Cup></Cup>
+    <input type="radio" name="goal" value="2022">   2022 World <Cup></Cup>
+</p>
+<p> Messi's current club?
+    <br><br>
+    <input type="radio" name="club" value="barcelona"> Barcelona  <Barcelona></Barcelona>
+    <br><br>
+    <input type="radio" name="club" value="psg"> PSG  <PSG></PSG>
+    <br><br>
+    <input type="radio" name="club" value="intermiami"> Inter Miami  <InterMiami></InterMiami>
+</p>
+            <br><br>
+            Message:<br>
+            <textarea rows="5" cols="30"></textarea><br><br>
+
+            <input type="submit" value="Send">
+        </form>
+
+    </div>
+<article>
+        <h2>My Favorite Player</h2>
+        <p>
+            Lionel Messi is an Argentine professional football (soccer) player and widely regarded as one of the greatest players in the history of the sport. He has won numerous awards and accolades, including multiple Ballon d'Or titles, and has set numerous records throughout his career.
+        </p>
+        <p>
+            Messi's playing style is characterized by his incredible dribbling skills, vision, goal-scoring ability, and playmaking skills. He has played for top clubs like FC Barcelona and Paris Saint-Germain, and has represented Argentina in international competitions.
+        </p>
+        <hr>
+        <h3>Quick Facts about Lionel Messi</h3>
+        <p><em>Lionel Messi is famous because he is considered one of the greatest football players of all time due to his extraordinary skill, consistency, and achievements in the sport. He became a global star during his long and successful career with FC Barcelona, where he broke countless records and became the club’s all-time top scorer. Messi is known for his incredible dribbling, precise control of the ball, vision, and ability to score and create goals in almost impossible situations. His fame also grew internationally when he led Argentina to victory in the 2022 FIFA World Cup, fulfilling a long-awaited dream for his country. Over the years, he has won multiple Ballon d’Or awards, which recognize him as the best player in the world, making him a legendary figure in football and a role model for millions of fans worldwide.</em>
+</p>
+<img src="image/image2.jpg" alt="Lionel Messi" style="width: 100%; border-radius: 100px;">
+    </article>
+</aside>
+    <aside>
+        <h3>Sidebar</h3>
+        <ul>
+            <li><a href="#">🏠 Home</a></li>
+            <li><a href="#">👤 About</a></li>
+            <li><a href="#">💻 Projects</a></li>
+            <li><a href="#">📧 Contact</a></li>
+        </ul>
+        <img src="image/image.jpg" alt="Placeholder Image" style="width:100%; border-radius: 10px;">
+        <h3><p>My Goat</p></h3>
+        <p>Lionel Messi is an Argentine professional football (soccer) player and widely regarded as one of the greatest players in the history of the sport.</p>
+        <p> 
+            <ol>
+                <li>Born: June 24, 1987</li>
+                <li>Height: 5'7" (170 cm)</li>
+                <li>Position: Forward</li>
+                <li>Clubs: FC Barcelona, Paris Saint-Germain</li>
+                <li>National Team: Argentina</li>
+                <li>Major Achievements: 7 Ballon d'Or awards, 4 Champions League titles, numerous domestic league titles, and Copa America winner with Argentina.</li>
+                <li>Playing Style: Known for his dribbling, vision, goal-scoring ability, and playmaking skills.</li>
+            </ol>
+        </p>
+        <p>Messi's fame grew internationally when he led Argentina to victory in the 2022 FIFA World Cup, fulfilling a long-awaited dream for his country.
+        he is a legendary figure in football and a role model for millions of fans worldwide
+        my favorite player of all time and my idol.....🩷</p>
+    </aside>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 My Website. All Rights Reserved.</p>
+</footer>
+</html>
